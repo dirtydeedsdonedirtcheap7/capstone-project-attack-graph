@@ -1,0 +1,21 @@
+[
+    {
+        "event_id": "25f39bdd-419c-43e3-8a65-a0a05300c725",
+        "timestamp": "2026-11-18T03:35:13.297754+00:00",
+        "source": "synthetic_generator",
+        "simulation": true,
+        "event_name": "AssumeRole",
+        "scenario": "unusual_role_assumption",
+        "details": {
+            "principal": "arn:aws:iam::111111111111:user/test-user",
+            "target_role": "arn:aws:iam::111111111111:role/AdminRole",
+            "source_ip": "198.51.100.25",
+            "result": "AccessDenied"
+        },
+        "ground_truth": {
+            "label": "SUSPICIOUS",
+            "attack_type": "unusual_role_assumption",
+            "is_attack": true
+        }
+    }
+]

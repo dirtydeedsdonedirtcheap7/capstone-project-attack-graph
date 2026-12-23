@@ -1,0 +1,176 @@
+{
+  "kev_feed_status": "live_fetched",
+  "total_kev_catalog_size": 1861,
+  "ir_comparison": {
+    "Baseline_A_Static_CVSS": {
+      "Precision@3": 0.0,
+      "Precision@5": 0.2,
+      "MRR": 0.2,
+      "NDCG@5": 0.131
+    },
+    "Proposed_Dynamic_Beta_TTC": {
+      "Precision@3": 1.0,
+      "Precision@5": 1.0,
+      "MRR": 1.0,
+      "NDCG@5": 1.0
+    }
+  },
+  "ranked_paths_dynamic": [
+    {
+      "rank": 1,
+      "path_id": "P03",
+      "actionable_gt": true,
+      "cvss_sum": 13.6,
+      "kev": false,
+      "epss": 0.12,
+      "ocsf_anomaly": true,
+      "beta_ttc_days": 30.36,
+      "novice_days": 37.39,
+      "moderate_days": 26.49,
+      "apt_days": 18.18
+    },
+    {
+      "rank": 2,
+      "path_id": "P08",
+      "actionable_gt": true,
+      "cvss_sum": 15.1,
+      "kev": true,
+      "epss": 0.971,
+      "ocsf_anomaly": true,
+      "beta_ttc_days": 31.1,
+      "novice_days": 38.3,
+      "moderate_days": 27.14,
+      "apt_days": 18.62
+    },
+    {
+      "rank": 3,
+      "path_id": "P02",
+      "actionable_gt": true,
+      "cvss_sum": 14.2,
+      "kev": true,
+      "epss": 0.885,
+      "ocsf_anomaly": true,
+      "beta_ttc_days": 37.96,
+      "novice_days": 46.76,
+      "moderate_days": 33.13,
+      "apt_days": 22.73
+    },
+    {
+      "rank": 4,
+      "path_id": "P09",
+      "actionable_gt": true,
+      "cvss_sum": 12.8,
+      "kev": false,
+      "epss": 0.095,
+      "ocsf_anomaly": true,
+      "beta_ttc_days": 43.65,
+      "novice_days": 53.76,
+      "moderate_days": 38.09,
+      "apt_days": 26.13
+    },
+    {
+      "rank": 5,
+      "path_id": "P01",
+      "actionable_gt": true,
+      "cvss_sum": 15.8,
+      "kev": true,
+      "epss": 0.942,
+      "ocsf_anomaly": true,
+      "beta_ttc_days": 44.35,
+      "novice_days": 54.62,
+      "moderate_days": 38.7,
+      "apt_days": 26.55
+    },
+    {
+      "rank": 6,
+      "path_id": "P04",
+      "actionable_gt": true,
+      "cvss_sum": 14.9,
+      "kev": true,
+      "epss": 0.961,
+      "ocsf_anomaly": false,
+      "beta_ttc_days": 50.99,
+      "novice_days": 62.8,
+      "moderate_days": 44.49,
+      "apt_days": 30.53
+    },
+    {
+      "rank": 7,
+      "path_id": "P11",
+      "actionable_gt": true,
+      "cvss_sum": 13.9,
+      "kev": true,
+      "epss": 0.948,
+      "ocsf_anomaly": false,
+      "beta_ttc_days": 59.06,
+      "novice_days": 72.73,
+      "moderate_days": 51.53,
+      "apt_days": 35.36
+    },
+    {
+      "rank": 8,
+      "path_id": "P12",
+      "actionable_gt": false,
+      "cvss_sum": 11.4,
+      "kev": true,
+      "epss": 0.052,
+      "ocsf_anomaly": false,
+      "beta_ttc_days": 138.12,
+      "novice_days": 170.1,
+      "moderate_days": 120.53,
+      "apt_days": 82.7
+    },
+    {
+      "rank": 9,
+      "path_id": "P05",
+      "actionable_gt": false,
+      "cvss_sum": 16.4,
+      "kev": false,
+      "epss": 0.041,
+      "ocsf_anomaly": false,
+      "beta_ttc_days": 156.28,
+      "novice_days": 192.47,
+      "moderate_days": 136.37,
+      "apt_days": 93.57
+    },
+    {
+      "rank": 10,
+      "path_id": "P07",
+      "actionable_gt": false,
+      "cvss_sum": 19.1,
+      "kev": false,
+      "epss": 0.038,
+      "ocsf_anomaly": false,
+      "beta_ttc_days": 187.47,
+      "novice_days": 230.88,
+      "moderate_days": 163.59,
+      "apt_days": 112.24
+    },
+    {
+      "rank": 11,
+      "path_id": "P06",
+      "actionable_gt": false,
+      "cvss_sum": 18.2,
+      "kev": true,
+      "epss": 0.975,
+      "ocsf_anomaly": false,
+      "beta_ttc_days": "Infinity",
+      "novice_days": "Infinity",
+      "moderate_days": "Infinity",
+      "apt_days": "Infinity"
+    },
+    {
+      "rank": 12,
+      "path_id": "P10",
+      "actionable_gt": false,
+      "cvss_sum": 17.5,
+      "kev": true,
+      "epss": 0.91,
+      "ocsf_anomaly": false,
+      "beta_ttc_days": "Infinity",
+      "novice_days": "Infinity",
+      "moderate_days": "Infinity",
+      "apt_days": "Infinity"
+    }
+  ]
+}

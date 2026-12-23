@@ -1,0 +1,13 @@
+path_id,cvss_sum,static_cvss_rank,beta_ttc_days,dynamic_beta_ttc_rank,rank_delta_static_minus_dynamic,actionable_gt,kev,epss,ocsf_anomaly
+P03,13.6,10,30.36,1,9,A,False,0.12,True
+P08,15.1,6,31.1,2,4,A,True,0.971,True
+P02,14.2,8,37.96,3,5,A,True,0.885,True
+P09,12.8,11,43.65,4,7,A,False,0.095,True
+P01,15.8,5,44.35,5,0,A,True,0.942,True
+P04,14.9,7,50.99,6,1,A,True,0.961,False
+P11,13.9,9,59.06,7,2,A,True,0.948,False
+P12,11.4,12,138.12,8,4,N,True,0.052,False
+P05,16.4,4,156.28,9,-5,N,False,0.041,False
+P07,19.1,1,187.47,10,-9,N,False,0.038,False
+P06,18.2,2,Infinity,11,-9,N,True,0.975,False
+P10,17.5,3,Infinity,12,-9,N,True,0.91,False

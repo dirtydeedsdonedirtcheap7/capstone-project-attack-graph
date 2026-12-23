@@ -1,0 +1,10 @@
+statistic,value,units,evidence
+n,50,runs,range(50) in benchmark source; sample count not stored in artifact
+mean,13.43,ms,saved artifact; raw samples unavailable
+median,10.64,ms,saved artifact; raw samples unavailable
+std,NOT_FOUND_IN_REPO,ms,raw samples and standard deviation not stored
+min,NOT_FOUND_IN_REPO,ms,raw samples not stored
+p90,NOT_FOUND_IN_REPO,ms,raw samples not stored
+p95,22.0,ms,saved artifact; benchmark code uses sorted[int(0.95*n)-1]
+p99,NOT_FOUND_IN_REPO,ms,raw samples not stored
+max,52.99,ms,saved artifact; raw samples unavailable

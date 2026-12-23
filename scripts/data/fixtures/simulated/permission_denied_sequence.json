@@ -1,0 +1,37 @@
+[
+    {
+        "event_id": "02053b27-00ff-4fa0-b3e8-457d590de4a1",
+        "timestamp": "2026-11-18T03:35:13.297754+00:00",
+        "source": "synthetic_generator",
+        "simulation": true,
+        "event_name": "ListBuckets",
+        "scenario": "permission_denied_sequence",
+        "details": {
+            "principal": "arn:aws:iam::111111111111:user/test-user",
+            "result": "AccessDenied"
+        },
+        "ground_truth": {
+            "label": "SUSPICIOUS",
+            "attack_type": "permission_denied_sequence",
+            "is_attack": true
+        }
+    },
+    {
+        "event_id": "92b24541-32d2-4dfc-ba8f-d3c9d3a360e3",
+        "timestamp": "2026-11-18T03:35:13.297754+00:00",
+        "source": "synthetic_generator",
+        "simulation": true,
+        "event_name": "GetObject",
+        "scenario": "permission_denied_sequence",
+        "details": {
+            "principal": "arn:aws:iam::111111111111:user/test-user",
+            "resource": "arn:aws:s3:::sensitive-test-bucket/private.json",
+            "result": "AccessDenied"
+        },
+        "ground_truth": {
+            "label": "SUSPICIOUS",
+            "attack_type": "permission_denied_sequence",
+            "is_attack": true
+        }
+    }
+]

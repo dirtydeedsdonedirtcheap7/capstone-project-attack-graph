@@ -1,0 +1,7 @@
+entry_principal,target_asset,hop_count,edge_sequence
+bob,AdminRole,2,ATTACHED_TO -> PASS_ROLE
+raynor-rollback,AdminRole,2,ATTACHED_TO -> PRIVILEGE_TO
+bob,ecv-prod-audit-vault,3,ATTACHED_TO -> PASS_ROLE -> PRIVILEGE_TO
+raynor-rollback,ecv-prod-audit-vault,3,ATTACHED_TO -> PRIVILEGE_TO -> PRIVILEGE_TO
+bob,AdminRole,4,ATTACHED_TO -> PRIVILEGE_TO -> USES_PROFILE -> ASSUMES_ROLE
+bob,ecv-prod-audit-vault,5,ATTACHED_TO -> PRIVILEGE_TO -> USES_PROFILE -> ASSUMES_ROLE -> PRIVILEGE_TO

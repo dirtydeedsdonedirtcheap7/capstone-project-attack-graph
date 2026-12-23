@@ -1,0 +1,97 @@
+{
+  "sandbox_account": "222222222222",
+  "simulation_latency_ms": 0.11,
+  "agent_execution_trace": [
+    {
+      "agent": "ReconAgent",
+      "action": "Enumerate IAM policies for user/bob",
+      "path": "P01"
+    },
+    {
+      "agent": "ExploitAgent",
+      "action": "Inspect sandbox-app-server IMDS configuration",
+      "path": "P01"
+    },
+    {
+      "agent": "PrivilegeEscalationAgent",
+      "action": "Chain iam:PassRole + ec2:RunInstances with AdminInstanceProfile",
+      "path": "P01"
+    },
+    {
+      "agent": "SupervisorAgent",
+      "action": "Verify cross-account S3 access boundary",
+      "path": "P01"
+    }
+  ],
+  "rag_detection_summary": {
+    "total_events_analyzed": 5,
+    "unique_mitre_techniques_mapped": [
+      "T1078.004",
+      "T1098.003",
+      "T1552.005"
+    ],
+    "detections": [
+      {
+        "event_id": "e4658fc7-4831-4257-be5f-73492dda72a0",
+        "api_operation": "iam:ListAttachedUserPolicies",
+        "principal": "arn:aws:iam::222222222222:user/bob",
+        "mitre_technique_id": "T1078.004",
+        "mitre_tactic": "Initial Access / Persistence",
+        "mitre_name": "Valid Accounts: Cloud Accounts",
+        "recommended_guardrail": "Enforce MFA, rotate static IAM access keys, and migrate developer principals to IAM Identity Center federation."
+      },
+      {
+        "event_id": "012f3919-ad18-4b3c-914d-d5eeaf74734f",
+        "api_operation": "ec2:DescribeInstances",
+        "principal": "arn:aws:iam::222222222222:user/bob",
+        "mitre_technique_id": "T1552.005",
+        "mitre_tactic": "Credential Access",
+        "mitre_name": "Unsecured Credentials: Cloud Instance Metadata API",
+        "recommended_guardrail": "Enforce IMDSv2 (HttpTokens=required) across all EC2 launch templates and set HttpPutResponseHopLimit=1."
+      },
+      {
+        "event_id": "72e0d30f-f1d7-4590-acf0-c1bacc2a0697",
+        "api_operation": "iam:PassRole",
+        "principal": "arn:aws:iam::222222222222:user/bob",
+        "mitre_technique_id": "T1098.003",
+        "mitre_tactic": "Privilege Escalation",
+        "mitre_name": "Account Manipulation: Additional Cloud Roles",
+        "recommended_guardrail": "Restrict iam:PassRole via iam:PassedToService condition keys and attach an IAM Permissions Boundary capping maximum effective privileges."
+      },
+      {
+        "event_id": "e0a1aecf-9669-4f5f-a6d0-ca0ed156613f",
+        "api_operation": "ec2:RunInstances",
+        "principal": "arn:aws:iam::222222222222:user/bob",
+        "mitre_technique_id": "T1098.003",
+        "mitre_tactic": "Privilege Escalation",
+        "mitre_name": "Account Manipulation: Additional Cloud Roles",
+        "recommended_guardrail": "Restrict iam:PassRole via iam:PassedToService condition keys and attach an IAM Permissions Boundary capping maximum effective privileges."
+      },
+      {
+        "event_id": "cf2056b9-2f5c-45e6-8b95-65485b0fcdfc",
+        "api_operation": "sts:AssumeRole",
+        "principal": "arn:aws:iam::222222222222:role/AdminRole",
+        "mitre_technique_id": "T1098.003",
+        "mitre_tactic": "Privilege Escalation",
+        "mitre_name": "Account Manipulation: Additional Cloud Roles",
+        "recommended_guardrail": "Restrict iam:PassRole via iam:PassedToService condition keys and attach an IAM Permissions Boundary capping maximum effective privileges."
+      }
+    ],
+    "synthesized_iam_guardrail": {
+      "Version": "2012-10-17",
+      "Statement": [
+        {
+          "Sid": "EnforceIMDSv2AndRestrictPassRoleToAppRoles",
+          "Effect": "Deny",
+          "Action": "iam:PassRole",
+          "Resource": "arn:aws:iam::222222222222:role/AdminRole",
+          "Condition": {
+            "StringNotEquals": {
+              "aws:PrincipalArn": "arn:aws:iam::222222222222:role/SecurityBreakGlassRole"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

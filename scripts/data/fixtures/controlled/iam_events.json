@@ -1,0 +1,69 @@
+[
+    {
+        "event_id": "f2623b70-a20d-48bc-945d-7bf342765afe",
+        "timestamp": "2026-11-18T03:35:05.545681+00:00",
+        "source": "localstack",
+        "simulation": false,
+        "service": "iam",
+        "event_name": "ListRoles",
+        "expected_outcome": null,
+        "status": "SUCCESS",
+        "error_code": null,
+        "response": {
+            "Roles": [],
+            "IsTruncated": false,
+            "ResponseMetadata": {
+                "RequestId": "e13eaf86-8185-4b26-a8e5-e25cdbf38ecd",
+                "HTTPStatusCode": 200,
+                "HTTPHeaders": {
+                    "server": "TwistedWeb/26.10.0",
+                    "date": "Wed, 18 Nov 2026 03:35:07 GMT",
+                    "content-type": "text/xml",
+                    "content-length": "300",
+                    "x-amzn-requestid": "e13eaf86-8185-4b26-a8e5-e25cdbf38ecd",
+                    "x-localstack": "2026.10.7"
+                },
+                "RetryAttempts": 0
+            }
+        }
+    },
+    {
+        "event_id": "acef0988-0c3c-4326-8e47-745406a6de79",
+        "timestamp": "2026-11-18T03:35:07.597248+00:00",
+        "source": "localstack",
+        "simulation": false,
+        "service": "iam",
+        "event_name": "GetPolicy",
+        "expected_outcome": null,
+        "status": "SUCCESS",
+        "error_code": null,
+        "response": {
+            "Policy": {
+                "PolicyName": "ReadOnlyAccess",
+                "PolicyId": "ANPA206114B2346A5D550",
+                "Arn": "arn:aws:iam::aws:policy/ReadOnlyAccess",
+                "Path": "/",
+                "DefaultVersionId": "v185",
+                "AttachmentCount": 0,
+                "PermissionsBoundaryUsageCount": 0,
+                "IsAttachable": true,
+                "CreateDate": "2015-02-06 18:39:48+00:00",
+                "UpdateDate": "2026-05-18 15:42:10+00:00",
+                "Tags": []
+            },
+            "ResponseMetadata": {
+                "RequestId": "a4b1d3e8-0155-4f15-bb7b-65ef05484356",
+                "HTTPStatusCode": 200,
+                "HTTPHeaders": {
+                    "server": "TwistedWeb/26.10.0",
+                    "date": "Wed, 18 Nov 2026 03:35:07 GMT",
+                    "content-type": "text/xml",
+                    "content-length": "692",
+                    "x-amzn-requestid": "a4b1d3e8-0155-4f15-bb7b-65ef05484356",
+                    "x-localstack": "2026.10.7"
+                },
+                "RetryAttempts": 0
+            }
+        }
+    }
+]

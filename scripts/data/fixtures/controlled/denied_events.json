@@ -1,0 +1,70 @@
+[
+    {
+        "event_id": "0a42ce55-2cb8-443c-9fa5-7b13b4d325e1",
+        "timestamp": "2026-11-18T03:35:11.230662+00:00",
+        "source": "localstack",
+        "simulation": false,
+        "service": "s3",
+        "event_name": "ListBucketsWithInvalidCredentials",
+        "expected_outcome": "ACCESS_DENIED",
+        "status": "SUCCESS",
+        "error_code": null,
+        "response": {
+            "ResponseMetadata": {
+                "RequestId": "8a2cf475-93c8-4594-916a-55f487af2efa",
+                "HostId": "s9lzHYrFp76ZVxRcpX9+5cjAnEH2ROuNkd2BHfIa6UkFVdtjf5mKR3/eTPFvsiP/XV/VLi31234=",
+                "HTTPStatusCode": 200,
+                "HTTPHeaders": {
+                    "server": "TwistedWeb/26.10.0",
+                    "date": "Wed, 18 Nov 2026 03:35:13 GMT",
+                    "content-type": "application/xml",
+                    "access-control-allow-origin": "*",
+                    "access-control-allow-methods": "HEAD,GET,PUT,POST,DELETE,OPTIONS,PATCH",
+                    "access-control-allow-headers": "authorization,cache-control,content-length,content-md5,content-type,etag,location,x-localstack-target,x-amz-acl,x-amz-content-sha256,x-amz-date,x-amz-request-id,x-amz-security-token,x-amz-tagging,x-amz-target,x-amz-user-agent,x-amz-version-id,x-amzn-requestid,amz-sdk-invocation-id,amz-sdk-request,x-amz-log-type",
+                    "access-control-expose-headers": "etag,x-localstack,x-amz-version-id,x-amz-log-result,x-amz-executed-version,x-amz-function-error",
+                    "vary": "Origin",
+                    "content-length": "1270",
+                    "x-amz-request-id": "8a2cf475-93c8-4594-916a-55f487af2efa",
+                    "x-amz-id-2": "s9lzHYrFp76ZVxRcpX9+5cjAnEH2ROuNkd2BHfIa6UkFVdtjf5mKR3/eTPFvsiP/XV/VLi31234=",
+                    "x-localstack": "2026.10.7"
+                },
+                "RetryAttempts": 0
+            },
+            "Buckets": [
+                {
+                    "Name": "attack-graph-fixture-101fe8275d",
+                    "CreationDate": "2026-11-18 03:35:05+00:00",
+                    "BucketRegion": "ap-southeast-5",
+                    "BucketArn": "arn:aws:s3:::attack-graph-fixture-101fe8275d"
+                },
+                {
+                    "Name": "mock-security-normalized",
+                    "CreationDate": "2026-11-18 03:19:44+00:00",
+                    "BucketRegion": "ap-southeast-5",
+                    "BucketArn": "arn:aws:s3:::mock-security-normalized"
+                },
+                {
+                    "Name": "mock-security-parquet",
+                    "CreationDate": "2026-11-18 03:19:51+00:00",
+                    "BucketRegion": "ap-southeast-5",
+                    "BucketArn": "arn:aws:s3:::mock-security-parquet"
+                },
+                {
+                    "Name": "mock-security-raw",
+                    "CreationDate": "2026-11-18 03:19:34+00:00",
+                    "BucketRegion": "ap-southeast-5",
+                    "BucketArn": "arn:aws:s3:::mock-security-raw"
+                },
+                {
+                    "Name": "mock-target-raw",
+                    "CreationDate": "2026-11-18 03:13:44+00:00",
+                    "BucketRegion": "ap-southeast-5",
+                    "BucketArn": "arn:aws:s3:::mock-target-raw"
+                }
+            ],
+            "Owner": {
+                "ID": "75aa57f09aa0c8caeab4f8c24e99d10f8e7faeebf76c078efc7c6caea54ba06a"
+            }
+        }
+    }
+]

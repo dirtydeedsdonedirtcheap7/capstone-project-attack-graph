@@ -1,0 +1,4 @@
+ablation,precision_at_5,mrr,ndcg_at_5,latency_ms,notes
+static_cvss_only,0.2,0.2,0.13120507751234178,NOT_FOUND_IN_REPO,cvss_sum descending; no latency recorded
+beta_ttc_without_kev,1.0,1.0,1.0,NOT_FOUND_IN_REPO,KEV term disabled; static EPSS and OCSF inputs retained; no latency recorded
+full_beta_ttc_saved_artifact,1.0,1.0,1.0,NOT_FOUND_IN_REPO,saved full Beta-TTC ordering; no latency recorded

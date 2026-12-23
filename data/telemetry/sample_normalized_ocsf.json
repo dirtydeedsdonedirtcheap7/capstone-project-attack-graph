@@ -1,0 +1,40 @@
+[
+  {
+    "metadata_version": "1.1.0",
+    "class_uid": 6003,
+    "class_name": "API Activity",
+    "category_uid": 6,
+    "time": 1794995780000,
+    "event_date": "2026-11-18",
+    "activity_name": "PassRole",
+    "status": "Success",
+    "status_code": "200",
+    "actor_user_uid": "arn:aws:iam::222222222222:user/bob",
+    "actor_user_type": "IAMUser",
+    "actor_account_uid": "222222222222",
+    "src_endpoint_ip": "198.51.100.42",
+    "service_name": "iam",
+    "is_management_event": true,
+    "raw_event_id": "7bb0f993-186d-4418-ab7b-67920e8df90c",
+    "raw_data": "{\"eventVersion\": \"1.08\", \"userIdentity\": {\"type\": \"IAMUser\", \"principalId\": \"AIDA222222222BOB\", \"arn\": \"arn:aws:iam::222222222222:user/bob\", \"accountId\": \"222222222222\", \"userName\": \"bob\"}, \"eventTime\": \"2026-11-18T09:56:20Z\", \"eventSource\": \"iam.amazonaws.com\", \"eventName\": \"PassRole\", \"awsRegion\": \"us-east-1\", \"sourceIPAddress\": \"198.51.100.42\", \"userAgent\": \"aws-cli/2.15.0 Python/3.11.6\", \"requestParameters\": {\"roleArn\": \"arn:aws:iam::222222222222:role/AdminRole\"}, \"responseElements\": null, \"eventID\": \"7bb0f993-186d-4418-ab7b-67920e8df90c\", \"readOnly\": false, \"eventType\": \"AwsApiCall\", \"managementEvent\": true}"
+  },
+  {
+    "metadata_version": "1.1.0",
+    "class_uid": 6003,
+    "class_name": "API Activity",
+    "category_uid": 6,
+    "time": 1794995795000,
+    "event_date": "2026-11-18",
+    "activity_name": "RunInstances",
+    "status": "Success",
+    "status_code": "200",
+    "actor_user_uid": "arn:aws:iam::222222222222:user/bob",
+    "actor_user_type": "IAMUser",
+    "actor_account_uid": "222222222222",
+    "src_endpoint_ip": "198.51.100.42",
+    "service_name": "ec2",
+    "is_management_event": true,
+    "raw_event_id": "e897766d-7a67-4eca-8689-13ddd6eacf38",
+    "raw_data": "{\"eventVersion\": \"1.08\", \"userIdentity\": {\"type\": \"IAMUser\", \"principalId\": \"AIDA222222222BOB\", \"arn\": \"arn:aws:iam::222222222222:user/bob\", \"accountId\": \"222222222222\", \"userName\": \"bob\"}, \"eventTime\": \"2026-11-18T09:56:35Z\", \"eventSource\": \"ec2.amazonaws.com\", \"eventName\": \"RunInstances\", \"awsRegion\": \"us-east-1\", \"sourceIPAddress\": \"198.51.100.42\", \"userAgent\": \"aws-cli/2.15.0 Python/3.11.6\", \"requestParameters\": {\"iamInstanceProfile\": {\"name\": \"AdminInstanceProfile\"}, \"instanceType\": \"t3.micro\"}, \"responseElements\": {\"instancesSet\": {\"items\": [{\"instanceId\": \"i-7d2f7b8487fed921c\"}]}}, \"eventID\": \"e897766d-7a67-4eca-8689-13ddd6eacf38\", \"readOnly\": false, \"eventType\": \"AwsApiCall\", \"managementEvent\": true}"
+  }
+]

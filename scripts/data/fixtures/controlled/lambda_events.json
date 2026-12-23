@@ -1,0 +1,30 @@
+[
+    {
+        "event_id": "ebb2478c-6ac4-4f7a-9227-5a990f1a49c1",
+        "timestamp": "2026-11-18T03:35:07.647156+00:00",
+        "source": "localstack",
+        "simulation": false,
+        "service": "lambda",
+        "event_name": "ListFunctions",
+        "expected_outcome": null,
+        "status": "SUCCESS",
+        "error_code": null,
+        "response": {
+            "ResponseMetadata": {
+                "RequestId": "64bcb373-f357-402b-8abf-1f19625bf0c1",
+                "HTTPStatusCode": 200,
+                "HTTPHeaders": {
+                    "server": "TwistedWeb/26.10.0",
+                    "date": "Wed, 18 Nov 2026 03:35:09 GMT",
+                    "content-type": "text/plain; charset=utf-8",
+                    "content-length": "17",
+                    "x-amzn-requestid": "64bcb373-f357-402b-8abf-1f19625bf0c1",
+                    "x-amz-request-id": "64bcb373-f357-402b-8abf-1f19625bf0c1",
+                    "x-localstack": "2026.10.7"
+                },
+                "RetryAttempts": 0
+            },
+            "Functions": []
+        }
+    }
+]

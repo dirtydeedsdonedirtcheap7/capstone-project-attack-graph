@@ -1,0 +1,72 @@
+{
+  "graph_ingestion_ms": 6782.72,
+  "cypher_k6_mean_ms": 13.43,
+  "cypher_k6_median_ms": 10.64,
+  "cypher_k6_p95_ms": 22.0,
+  "cypher_k6_max_ms": 52.99,
+  "sla_threshold_ms": 2000.0,
+  "sla_passed": true,
+  "discovered_paths": [
+    {
+      "entryPrincipal": "bob",
+      "targetAsset": "AdminRole",
+      "hopDepth": 2,
+      "edgeChain": [
+        "ATTACHED_TO",
+        "PASS_ROLE"
+      ]
+    },
+    {
+      "entryPrincipal": "raynor-rollback",
+      "targetAsset": "AdminRole",
+      "hopDepth": 2,
+      "edgeChain": [
+        "ATTACHED_TO",
+        "PRIVILEGE_TO"
+      ]
+    },
+    {
+      "entryPrincipal": "bob",
+      "targetAsset": "ecv-prod-audit-vault",
+      "hopDepth": 3,
+      "edgeChain": [
+        "ATTACHED_TO",
+        "PASS_ROLE",
+        "PRIVILEGE_TO"
+      ]
+    },
+    {
+      "entryPrincipal": "raynor-rollback",
+      "targetAsset": "ecv-prod-audit-vault",
+      "hopDepth": 3,
+      "edgeChain": [
+        "ATTACHED_TO",
+        "PRIVILEGE_TO",
+        "PRIVILEGE_TO"
+      ]
+    },
+    {
+      "entryPrincipal": "bob",
+      "targetAsset": "AdminRole",
+      "hopDepth": 4,
+      "edgeChain": [
+        "ATTACHED_TO",
+        "PRIVILEGE_TO",
+        "USES_PROFILE",
+        "ASSUMES_ROLE"
+      ]
+    },
+    {
+      "entryPrincipal": "bob",
+      "targetAsset": "ecv-prod-audit-vault",
+      "hopDepth": 5,
+      "edgeChain": [
+        "ATTACHED_TO",
+        "PRIVILEGE_TO",
+        "USES_PROFILE",
+        "ASSUMES_ROLE",
+        "PRIVILEGE_TO"
+      ]
+    }
+  ]
+}

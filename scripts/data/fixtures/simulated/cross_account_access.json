@@ -1,0 +1,21 @@
+[
+    {
+        "event_id": "2f8e9b96-1209-4321-97a7-62d58e05392b",
+        "timestamp": "2026-11-18T03:35:13.297754+00:00",
+        "source": "synthetic_generator",
+        "simulation": true,
+        "event_name": "AssumeRole",
+        "scenario": "cross_account_access",
+        "details": {
+            "source_account": "111111111111",
+            "target_account": "222222222222",
+            "target_role": "arn:aws:iam::222222222222:role/CrossAccountRole",
+            "result": "AccessDenied"
+        },
+        "ground_truth": {
+            "label": "SUSPICIOUS",
+            "attack_type": "cross_account_access",
+            "is_attack": true
+        }
+    }
+]

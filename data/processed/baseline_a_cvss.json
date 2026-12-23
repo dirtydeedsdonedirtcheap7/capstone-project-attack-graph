@@ -1,0 +1,30 @@
+[
+  {
+    "path_id": "PATH-02",
+    "chain": "User:david -> Policy:PolicyEditorMisconfig -> Policy:FullAdminPolicy",
+    "cvss_resistance_score": 1.2,
+    "hop_count": 2,
+    "baseline_a_rank": 1
+  },
+  {
+    "path_id": "PATH-01",
+    "chain": "User:bob -> Policy:DevComputeDeployPolicy -> EC2:sandbox-app-server -> Role:AdminRole",
+    "cvss_resistance_score": 2.2,
+    "hop_count": 3,
+    "baseline_a_rank": 2
+  },
+  {
+    "path_id": "PATH-04",
+    "chain": "Role:DeveloperRole -> Policy:ServerlessDeployMisconfig -> Lambda:sandbox-data-processor -> Role:LambdaExecutionRole",
+    "cvss_resistance_score": 2.5,
+    "hop_count": 3,
+    "baseline_a_rank": 3
+  },
+  {
+    "path_id": "PATH-03",
+    "chain": "User:emily -> Policy:RoleInlineAdminEscalation -> Role:BackupRole -> S3:enterprise-buckets",
+    "cvss_resistance_score": 8.7,
+    "hop_count": 3,
+    "baseline_a_rank": 4
+  }
+]

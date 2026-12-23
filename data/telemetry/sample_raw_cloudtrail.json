@@ -1,0 +1,117 @@
+{
+  "Records": [
+    {
+      "eventVersion": "1.08",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDA222222222BOB",
+        "arn": "arn:aws:iam::222222222222:user/bob",
+        "accountId": "222222222222",
+        "userName": "bob"
+      },
+      "eventTime": "2026-11-18T09:56:20Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "PassRole",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.42",
+      "userAgent": "aws-cli/2.15.0 Python/3.11.6",
+      "requestParameters": {
+        "roleArn": "arn:aws:iam::222222222222:role/AdminRole"
+      },
+      "responseElements": null,
+      "eventID": "7bb0f993-186d-4418-ab7b-67920e8df90c",
+      "readOnly": false,
+      "eventType": "AwsApiCall",
+      "managementEvent": true
+    },
+    {
+      "eventVersion": "1.08",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDA222222222BOB",
+        "arn": "arn:aws:iam::222222222222:user/bob",
+        "accountId": "222222222222",
+        "userName": "bob"
+      },
+      "eventTime": "2026-11-18T09:56:35Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "RunInstances",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.42",
+      "userAgent": "aws-cli/2.15.0 Python/3.11.6",
+      "requestParameters": {
+        "iamInstanceProfile": {
+          "name": "AdminInstanceProfile"
+        },
+        "instanceType": "t3.micro"
+      },
+      "responseElements": {
+        "instancesSet": {
+          "items": [
+            {
+              "instanceId": "i-7d2f7b8487fed921c"
+            }
+          ]
+        }
+      },
+      "eventID": "e897766d-7a67-4eca-8689-13ddd6eacf38",
+      "readOnly": false,
+      "eventType": "AwsApiCall",
+      "managementEvent": true
+    },
+    {
+      "eventVersion": "1.08",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDA222222222DAVID",
+        "arn": "arn:aws:iam::222222222222:user/david",
+        "accountId": "222222222222",
+        "userName": "david"
+      },
+      "eventTime": "2026-11-18T09:56:45Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "CreatePolicyVersion",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "203.0.113.88",
+      "userAgent": "Boto3/1.34.0 Python/3.11.6",
+      "requestParameters": {
+        "policyArn": "arn:aws:iam::222222222222:policy/PolicyEditorMisconfig",
+        "setAsDefault": true
+      },
+      "responseElements": {
+        "policyVersion": {
+          "versionId": "v2",
+          "isDefaultVersion": true
+        }
+      },
+      "eventID": "554c9c05-c023-4730-829b-e15429dfc519",
+      "readOnly": false,
+      "eventType": "AwsApiCall",
+      "managementEvent": true
+    },
+    {
+      "eventVersion": "1.08",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AROA222222222DEV:session-01",
+        "arn": "arn:aws:sts::222222222222:assumed-role/DeveloperRole/session-01",
+        "accountId": "222222222222"
+      },
+      "eventTime": "2026-11-18T09:56:55Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "10.0.1.15",
+      "userAgent": "aws-sdk-python/1.34.0",
+      "requestParameters": {
+        "bucketName": "enterprise-sensitive-data",
+        "key": "financials/q3.csv"
+      },
+      "responseElements": null,
+      "eventID": "8af3871d-715e-4256-9fc0-20ac0f834462",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": false
+    }
+  ]
+}
