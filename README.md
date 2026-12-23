@@ -1,8 +1,6 @@
 # AWS Cloud Attack Graph
 
-An MSc research prototype for exploring cloud identity attack paths, prioritizing
-paths with a Beta-TTC model, and mapping sample telemetry to MITRE ATT&CK.
-This repository contains source code, small fixtures, saved benchmark results,
+Capstone Project 2 for Sunway University. Dynamic AWS IAM attack graph & autonomous threat modeling pipeline built with Neo4j, OCSF CloudTrail ETL, CISA KEV/EPSS TTC scoring, LangGraph, and Gemini 2.5 Pro RAG. This repository contains source code, small fixtures, saved benchmark results,
 figures, and a reproducibility audit. It is not a production AWS security tool.
 
 ## Evidence and scope
